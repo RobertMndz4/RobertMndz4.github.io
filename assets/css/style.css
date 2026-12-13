@@ -267,6 +267,16 @@ nav ul li a:hover::after {
     transform: translateY(-2px);
 }
 
+.btn:disabled {
+    background: #e9ecef;
+    color: var(--dark-text-color);
+    cursor: not-allowed;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    transform: none;
+}
+
 .btn-secondary {
     background: transparent;
     color: var(--primary-color);
@@ -428,19 +438,30 @@ footer p {
 
 @media (max-width: 768px) {
     /* Menú adaptado para pantalla móvil */
+    nav .container {
+        width: 100%;
+        padding-inline: 8px;
+    }
+
     nav ul {
-        padding: 8px 0;
+        flex-wrap: wrap;
         justify-content: space-around;
+        padding: 4px 0;
     }
 
     nav ul li a {
-        padding: 10px 8px;
+        display: block;
+        padding: 6px;
         font-size: 0.85rem;
         letter-spacing: 0;
     }
 
     header h1 {
         font-size: 2.8rem;
+    }
+
+    .section h2 {
+        font-size: clamp(2rem, 9vw, 3rem);
     }
     
     .about-content {
@@ -453,13 +474,36 @@ footer p {
     }
 
     .projects-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .project-buttons {
+        flex-wrap: wrap;
     }
 
     .skills-table {
-        grid-template-columns: 1fr;
-        padding: 20px;
+        grid-template-columns: minmax(0, 1fr);
+        padding: 16px;
         gap: 40px;
+    }
+
+    .skill-column {
+        padding-inline: 0;
+    }
+
+    .skill-header {
+        gap: 10px;
+    }
+
+    .skill-header i {
+        font-size: 1.5rem;
+        margin-right: 0;
+        width: auto;
+    }
+
+    .skill-header h3 {
+        font-size: 1.4rem;
+        overflow-wrap: anywhere;
     }
 
     .skill-column:not(:last-child) {
