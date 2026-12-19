@@ -157,9 +157,9 @@
                     </h3>
 
                     <p>
-                        Proyecto de análisis de estados financieros e indicadores empresariales,
-                        utilizando Power Query y Power BI para transformar información financiera
-                        en dashboards orientados a la toma de decisiones.
+                        Sistema de reporting financiero desarrollado en Python que consolida
+                        información presupuestaria, identifica desviaciones de gasto y genera
+                        informes ejecutivos para la toma de decisiones.
                     </p>
 
                     <div class="project-buttons">
@@ -348,12 +348,13 @@
     id="financial-project-dialog"
     class="financial-case-modal"
     aria-labelledby="financial-case-title"
-    aria-describedby="financial-case-status"
+    aria-describedby="financial-case-summary"
 >
     <div class="financial-case-header">
         <div>
             <p class="financial-case-label">Business Case</p>
-            <h2 id="financial-case-title">Análisis Financiero &amp; Business Intelligence</h2>
+            <h2 id="financial-case-title">Automated Financial Reporting System</h2>
+            <p class="financial-case-subtitle">Finanzas Corporativas · Análisis de Datos · Automatización</p>
         </div>
         <button
             type="button"
@@ -365,50 +366,107 @@
     </div>
 
     <div class="financial-case-body">
-        <p id="financial-case-status" class="financial-case-status">
-            Contenido del caso de negocio en preparación.
+
+        <p id="financial-case-summary">
+            Sistema automatizado de reporting financiero desarrollado en Python para facilitar el seguimiento presupuestario,
+            identificar desviaciones de gasto y generar información para la toma de decisiones gerenciales.
         </p>
 
-        <!-- Completar cada sección con el contenido real del proyecto. -->
+        <dl class="financial-case-metrics">
+            <div><dt>Registros procesados</dt><dd>600</dd></div>
+            <div><dt>Sedes analizadas</dt><dd>50</dd></div>
+            <div><dt>Informes generados</dt><dd>13</dd></div>
+        </dl>
+
         <section class="financial-case-section">
-            <h3>Resumen ejecutivo</h3>
-            <!-- Añadir una síntesis del contexto, la solución y el valor del proyecto. -->
+            <h3>1. Contexto y problemática empresarial</h3>
+            <p>Las áreas de Finanzas necesitan realizar un seguimiento periódico de los presupuestos asignados a las diferentes unidades empresariales.</p>
+            <p>La consolidación manual de información, el cálculo de indicadores y la elaboración individual de reportes pueden generar tareas repetitivas, inconsistencias y demoras en la presentación de resultados.</p>
         </section>
 
         <section class="financial-case-section">
-            <h3>Problemática empresarial</h3>
-            <!-- Añadir el problema de negocio y la necesidad de información. -->
+            <h3>2. Objetivo del proyecto</h3>
+            <p>Automatizar el proceso de reporting financiero mediante una solución que permita consolidar información presupuestaria, calcular indicadores de desempeño, identificar desviaciones y generar informes ejecutivos personalizados.</p>
         </section>
 
         <section class="financial-case-section">
-            <h3>Objetivos del proyecto</h3>
-            <!-- Añadir el objetivo general y los objetivos específicos. -->
+            <h3>3. Metodología de la solución</h3>
+            <p>El sistema procesa una base de datos financiera simulada de 600 registros, correspondientes a 12 unidades empresariales distribuidas en 50 sedes del Perú.</p>
+            <ol class="financial-case-flow" aria-label="Flujo de procesamiento financiero">
+                <li><i class="fas fa-file-excel" aria-hidden="true"></i><span>Extracción de datos desde Excel</span></li>
+                <li><i class="fas fa-check-circle" aria-hidden="true"></i><span>Validación de información</span></li>
+                <li><i class="fas fa-layer-group" aria-hidden="true"></i><span>Consolidación de datos con Pandas</span></li>
+                <li><i class="fas fa-calculator" aria-hidden="true"></i><span>Cálculo de indicadores financieros</span></li>
+                <li><i class="fas fa-chart-line" aria-hidden="true"></i><span>Análisis de desviaciones</span></li>
+                <li><i class="fas fa-file-word" aria-hidden="true"></i><span>Generación de informes corporativos</span></li>
+            </ol>
         </section>
 
         <section class="financial-case-section">
-            <h3>Solución y metodología</h3>
-            <!-- Añadir las fuentes, la preparación de los datos y el proceso de análisis. -->
+            <h3>4. Resultados financieros</h3>
+            <table class="financial-case-table financial-case-results" aria-label="Resultados financieros simulados">
+                <thead><tr><th scope="col">Indicador</th><th scope="col">Resultado</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">Presupuesto asignado</th><td>S/ 11,639,600</td></tr>
+                    <tr><th scope="row">Gasto ejecutado</th><td>S/ 11,592,993</td></tr>
+                    <tr><th scope="row">Desviación presupuestaria</th><td>−S/ 46,607</td></tr>
+                    <tr><th scope="row">Ejecución presupuestaria</th><td>99.60%</td></tr>
+                    <tr><th scope="row">Unidades con sobrepresupuesto</th><td>6 de 12</td></tr>
+                </tbody>
+            </table>
+
+            <div class="financial-case-insight">
+                <h4>Principal hallazgo</h4>
+                <p>Aunque el gasto consolidado se encuentra por debajo del presupuesto asignado, seis unidades empresariales presentan excesos presupuestarios. Distribución registra el mayor exceso monetario, equivalente a <strong>S/ 47,653</strong>.</p>
+            </div>
+
+            <h4>Recomendación gerencial</h4>
+            <p>Priorizar la revisión de las unidades con mayores desviaciones, identificar las causas del exceso de gasto y evaluar medidas correctivas en coordinación con sus responsables.</p>
         </section>
 
         <section class="financial-case-section">
-            <h3>Resultados y hallazgos</h3>
-            <!-- Añadir los indicadores, gráficos e interpretaciones reales. -->
+            <h3>5. Valor para el negocio</h3>
+            <ul class="financial-case-benefits">
+                <li>Automatización de tareas financieras repetitivas.</li>
+                <li>Estandarización de informes corporativos.</li>
+                <li>Validación de información financiera.</li>
+                <li>Identificación de desviaciones presupuestarias.</li>
+                <li>Apoyo al seguimiento financiero y la toma de decisiones.</li>
+            </ul>
+            <p class="financial-case-runtime">El sistema generó los 13 informes en <strong>0.54 segundos durante una prueba de ejecución local</strong>, utilizando información simulada.</p>
         </section>
 
         <section class="financial-case-section">
-            <h3>Recomendaciones de negocio</h3>
-            <!-- Añadir acciones sugeridas y sus fundamentos. -->
+            <h3>6. Demostración del proyecto</h3>
+            <p class="financial-case-pending">Evidencias de demostración pendientes de publicación.</p>
+            <div class="financial-case-media">
+                <!-- Sustituir las tarjetas pendientes por las imágenes y el video reales. -->
+                <div><i class="fas fa-file-excel" aria-hidden="true"></i><span>Base de datos financiera</span></div>
+                <div><i class="fas fa-file-alt" aria-hidden="true"></i><span>Informe corporativo generado</span></div>
+                <div><i class="fas fa-video" aria-hidden="true"></i><span>Video de ejecución del programa</span></div>
+            </div>
         </section>
 
         <section class="financial-case-section">
-            <h3>Tecnologías utilizadas</h3>
-            <!-- Añadir las herramientas efectivamente utilizadas. -->
+            <h3>7. Tecnologías utilizadas</h3>
+            <table class="financial-case-table" aria-label="Tecnologías utilizadas y su aplicación">
+                <thead><tr><th scope="col">Tecnología</th><th scope="col">Aplicación</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">Python</th><td>Automatización y lógica financiera.</td></tr>
+                    <tr><th scope="row">Pandas</th><td>Procesamiento y consolidación de datos.</td></tr>
+                    <tr><th scope="row">Excel</th><td>Fuente de información financiera.</td></tr>
+                    <tr><th scope="row">DocxTemplate</th><td>Generación automática de informes.</td></tr>
+                    <tr><th scope="row">GitHub</th><td>Documentación y control de versiones.</td></tr>
+                </tbody>
+            </table>
         </section>
 
-        <section class="financial-case-section">
-            <h3>Visualización del dashboard</h3>
-            <!-- Añadir la captura o el enlace real del dashboard cuando esté disponible. -->
-        </section>
+        <div class="financial-case-actions">
+            <!-- Cuando los recursos estén publicados, sustituir los botones deshabilitados por enlaces reales. -->
+            <button type="button" class="btn" disabled>Ver repositorio en GitHub</button>
+            <button type="button" class="btn btn-secondary" disabled>Ver informe corporativo</button>
+            <button type="button" class="btn btn-secondary" disabled>Ver demostración</button>
+        </div>
     </div>
 </dialog>
 
