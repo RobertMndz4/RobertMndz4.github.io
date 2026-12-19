@@ -50,3 +50,39 @@ function embedPowerBIDashboard() {
 
 // Initialize any additional components
 document.addEventListener('DOMContentLoaded', embedPowerBIDashboard);
+
+
+// Business Case modal: solo Análisis Financiero & Business Intelligence
+document.addEventListener('DOMContentLoaded', function() {
+    const dialog = document.getElementById('financial-project-dialog');
+    const openButton = document.getElementById('financial-project-open');
+    const closeButton = document.getElementById('financial-project-close');
+
+    if (!dialog || !openButton || !closeButton) return;
+
+    openButton.addEventListener('click', function() {
+        if (dialog.open) return;
+        dialog.showModal();
+        document.body.classList.add('financial-case-open');
+    });
+
+    closeButton.addEventListener('click', function() {
+        dialog.close();
+    });
+
+    // Cerrar cuando se hace clic fuera de la ventana.
+    dialog.addEventListener('click', function(event) {
+        if (event.target !== dialog) return;
+
+        const bounds = dialog.getBoundingClientRect();
+        const outside = event.clientX < bounds.left || event.clientX > bounds.right ||
+                        event.clientY < bounds.top || event.clientY > bounds.bottom;
+        if (outside) dialog.close();
+    });
+
+    // También se ejecuta al cerrar con la tecla Escape.
+    dialog.addEventListener('close', function() {
+        document.body.classList.remove('financial-case-open');
+        openButton.focus({ preventScroll: true });
+    });
+});

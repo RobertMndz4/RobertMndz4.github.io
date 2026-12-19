@@ -174,15 +174,16 @@
                             GitHub
                         </a>
 
-                        <!-- REEMPLAZAR con dashboard -->
-                        <a
-                            href="[LINK_DASHBOARD_FINANCIERO]"
-                            target="_blank"
-                            rel="noopener noreferrer"
+                        <!-- Abrir el caso de negocio del proyecto financiero -->
+                        <button
+                            type="button"
+                            id="financial-project-open"
                             class="btn btn-secondary"
+                            aria-haspopup="dialog"
+                            aria-controls="financial-project-dialog"
                         >
-                            Ver Dashboard
-                        </a>
+                            Ver Proyecto
+                        </button>
 
                     </div>
 
@@ -340,6 +341,76 @@
 
 </section>
 
+
+
+<!-- ==================== BUSINESS CASE: PROJECT 1 ==================== -->
+<dialog
+    id="financial-project-dialog"
+    class="financial-case-modal"
+    aria-labelledby="financial-case-title"
+    aria-describedby="financial-case-status"
+>
+    <div class="financial-case-header">
+        <div>
+            <p class="financial-case-label">Business Case</p>
+            <h2 id="financial-case-title">Análisis Financiero &amp; Business Intelligence</h2>
+        </div>
+        <button
+            type="button"
+            id="financial-project-close"
+            class="financial-case-close"
+            aria-label="Cerrar caso de negocio"
+            autofocus
+        >&times;</button>
+    </div>
+
+    <div class="financial-case-body">
+        <p id="financial-case-status" class="financial-case-status">
+            Contenido del caso de negocio en preparación.
+        </p>
+
+        <!-- Completar cada sección con el contenido real del proyecto. -->
+        <section class="financial-case-section">
+            <h3>Resumen ejecutivo</h3>
+            <!-- Añadir una síntesis del contexto, la solución y el valor del proyecto. -->
+        </section>
+
+        <section class="financial-case-section">
+            <h3>Problemática empresarial</h3>
+            <!-- Añadir el problema de negocio y la necesidad de información. -->
+        </section>
+
+        <section class="financial-case-section">
+            <h3>Objetivos del proyecto</h3>
+            <!-- Añadir el objetivo general y los objetivos específicos. -->
+        </section>
+
+        <section class="financial-case-section">
+            <h3>Solución y metodología</h3>
+            <!-- Añadir las fuentes, la preparación de los datos y el proceso de análisis. -->
+        </section>
+
+        <section class="financial-case-section">
+            <h3>Resultados y hallazgos</h3>
+            <!-- Añadir los indicadores, gráficos e interpretaciones reales. -->
+        </section>
+
+        <section class="financial-case-section">
+            <h3>Recomendaciones de negocio</h3>
+            <!-- Añadir acciones sugeridas y sus fundamentos. -->
+        </section>
+
+        <section class="financial-case-section">
+            <h3>Tecnologías utilizadas</h3>
+            <!-- Añadir las herramientas efectivamente utilizadas. -->
+        </section>
+
+        <section class="financial-case-section">
+            <h3>Visualización del dashboard</h3>
+            <!-- Añadir la captura o el enlace real del dashboard cuando esté disponible. -->
+        </section>
+    </div>
+</dialog>
 
 <!-- ==================== SKILLS ==================== -->
 <section id="skills" class="section">

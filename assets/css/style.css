@@ -512,3 +512,145 @@ footer p {
         padding-bottom: 30px;
     }
 }
+
+
+/* --- 10. Business Case modal (solo proyecto financiero) --- */
+#financial-project-open {
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+body.financial-case-open {
+    overflow: hidden;
+}
+
+.financial-case-modal {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    padding: 0;
+    width: min(860px, calc(100% - 32px));
+    max-width: none;
+    max-height: 85vh;
+    max-height: 85dvh;
+    border: 0;
+    border-radius: 10px;
+    color: var(--dark-text-color);
+    background-color: var(--white-color);
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.24);
+    overflow: hidden;
+}
+
+.financial-case-modal[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.financial-case-modal::backdrop {
+    background: rgba(26, 42, 76, 0.66);
+}
+
+.financial-case-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 26px 32px 24px;
+    background: var(--primary-color);
+    color: var(--white-color);
+    flex-shrink: 0;
+}
+
+.financial-case-label {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #b7e6fa;
+    margin-bottom: 5px;
+}
+
+.financial-case-header h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.3rem, 3vw, 2rem);
+    font-weight: 700;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.financial-case-close {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 5px;
+    background: transparent;
+    color: var(--white-color);
+    font-size: 1.6rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.financial-case-close:hover {
+    background: var(--secondary-color);
+}
+
+#financial-project-open:focus-visible,
+.financial-case-close:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+.financial-case-body {
+    padding: 26px 32px 32px;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.financial-case-status {
+    color: var(--light-text-color);
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    background: var(--light-bg-color);
+    border-left: 3px solid var(--accent-color);
+}
+
+.financial-case-section {
+    padding: 18px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.financial-case-section:last-child {
+    border-bottom: 0;
+}
+
+.financial-case-section h3 {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    color: var(--primary-color);
+    line-height: 1.4;
+}
+
+.financial-case-section p,
+.financial-case-section ul,
+.financial-case-section img {
+    margin-top: 12px;
+}
+
+.financial-case-section ul {
+    padding-left: 22px;
+}
+
+@media (max-width: 600px) {
+    .financial-case-modal {
+        width: calc(100% - 20px);
+        max-height: 92vh;
+        max-height: 92dvh;
+    }
+
+    .financial-case-header,
+    .financial-case-body {
+        padding: 18px;
+    }
+}
