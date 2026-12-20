@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="assets/css/style.css?v=20261218-3">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261219-1">
 </head>
 
 <body>
@@ -239,6 +239,36 @@
 
                 </div>
 
+            </div>
+
+
+            <!-- ==================== NUEVO PROYECTO: PLANTILLA ==================== -->
+            <div class="project-card">
+
+                <!-- Sustituir el marcador por una imagen del proyecto cuando esté disponible. -->
+                <div class="project-placeholder-image" role="img" aria-label="Portada pendiente">
+                    <i class="far fa-image" aria-hidden="true"></i>
+                </div>
+
+                <div class="project-card-content">
+                    <h3>Nuevo proyecto</h3>
+                    <p>Próximamente.</p>
+
+                    <div class="project-buttons">
+                        <!-- Sustituir por un enlace al repositorio real. -->
+                        <button type="button" class="btn" disabled>GitHub</button>
+
+                        <button
+                            type="button"
+                            id="new-project-open"
+                            class="btn btn-secondary"
+                            aria-haspopup="dialog"
+                            aria-controls="new-project-dialog"
+                        >
+                            Ver Proyecto
+                        </button>
+                    </div>
+                </div>
             </div>
 
 
@@ -465,6 +495,105 @@
             <!-- Cuando los recursos estén publicados, sustituir los botones deshabilitados por enlaces reales. -->
             <button type="button" class="btn" disabled>Ver repositorio en GitHub</button>
             <button type="button" class="btn btn-secondary" disabled>Ver informe corporativo</button>
+            <button type="button" class="btn btn-secondary" disabled>Ver demostración</button>
+        </div>
+    </div>
+</dialog>
+
+<!-- ==================== BUSINESS CASE: NUEVO PROYECTO ==================== -->
+<dialog
+    id="new-project-dialog"
+    class="financial-case-modal"
+    aria-labelledby="new-project-title"
+>
+    <div class="financial-case-header">
+        <div>
+            <p class="financial-case-label">Business Case</p>
+            <h2 id="new-project-title">Nuevo proyecto</h2>
+            <!-- Añadir aquí las áreas profesionales o categorías del proyecto. -->
+            <!-- <p class="financial-case-subtitle"></p> -->
+        </div>
+        <button
+            type="button"
+            id="new-project-close"
+            class="financial-case-close"
+            aria-label="Cerrar caso de negocio"
+            autofocus
+        >&times;</button>
+    </div>
+
+    <div class="financial-case-body">
+        <p class="financial-case-status">Contenido pendiente de publicación.</p>
+
+        <!-- Añadir resumen ejecutivo del nuevo proyecto aquí. -->
+
+        <dl class="financial-case-metrics">
+            <div><dt>Indicador 1</dt><dd>—</dd></div>
+            <div><dt>Indicador 2</dt><dd>—</dd></div>
+            <div><dt>Indicador 3</dt><dd>—</dd></div>
+        </dl>
+
+        <section class="financial-case-section">
+            <h3>1. Contexto y problemática empresarial</h3>
+            <!-- Añadir contexto y problema de negocio. -->
+        </section>
+
+        <section class="financial-case-section">
+            <h3>2. Objetivo del proyecto</h3>
+            <!-- Añadir objetivo. -->
+        </section>
+
+        <section class="financial-case-section">
+            <h3>3. Metodología de la solución</h3>
+            <!-- Añadir metodología. Para el diagrama usar una lista con clase financial-case-flow. -->
+        </section>
+
+        <section class="financial-case-section">
+            <h3>4. Resultados y hallazgos</h3>
+            <!-- Añadir indicadores reales en la tabla y completar las interpretaciones. -->
+            <table class="financial-case-table financial-case-results" aria-label="Resultados del nuevo proyecto">
+                <thead><tr><th scope="col">Indicador</th><th scope="col">Resultado</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">—</th><td>—</td></tr>
+                </tbody>
+            </table>
+            <div class="financial-case-insight">
+                <h4>Principal hallazgo</h4>
+                <!-- Añadir hallazgo. -->
+            </div>
+            <h4>Recomendación de negocio</h4>
+            <!-- Añadir recomendaciones. -->
+        </section>
+
+        <section class="financial-case-section">
+            <h3>5. Valor para el negocio</h3>
+            <!-- Añadir beneficios. -->
+        </section>
+
+        <section class="financial-case-section">
+            <h3>6. Demostración del proyecto</h3>
+            <!-- Sustituir los marcadores por evidencias reales. -->
+            <div class="financial-case-media">
+                <div><i class="far fa-image" aria-hidden="true"></i><span>Captura</span></div>
+                <div><i class="far fa-image" aria-hidden="true"></i><span>Resultado</span></div>
+                <div><i class="fas fa-video" aria-hidden="true"></i><span>Video</span></div>
+            </div>
+        </section>
+
+        <section class="financial-case-section">
+            <h3>7. Tecnologías utilizadas</h3>
+            <table class="financial-case-table" aria-label="Tecnologías del nuevo proyecto">
+                <thead><tr><th scope="col">Tecnología</th><th scope="col">Aplicación</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">—</th><td>—</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <div class="financial-case-actions">
+            <!-- Activar los enlaces cuando existan los recursos reales. -->
+            <button type="button" class="btn" disabled>Ver repositorio en GitHub</button>
+            <button type="button" class="btn btn-secondary" disabled>Ver resultado</button>
             <button type="button" class="btn btn-secondary" disabled>Ver demostración</button>
         </div>
     </div>
@@ -746,7 +875,7 @@
 </footer>
 
 
-<script src="assets/js/main.js?v=20261218-3"></script>
+<script src="assets/js/main.js?v=20261219-1"></script>
 
 </body>
 </html>

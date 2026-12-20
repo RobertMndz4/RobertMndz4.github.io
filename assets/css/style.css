@@ -515,7 +515,8 @@ footer p {
 
 
 /* --- 10. Business Case modal (solo proyecto financiero) --- */
-#financial-project-open {
+#financial-project-open,
+#new-project-open {
     font: inherit;
     font-weight: 700;
     cursor: pointer;
@@ -596,6 +597,7 @@ body.financial-case-open {
 }
 
 #financial-project-open:focus-visible,
+#new-project-open:focus-visible,
 .financial-case-close:focus-visible {
     outline: 3px solid var(--accent-color);
     outline-offset: 3px;
@@ -918,4 +920,17 @@ body.financial-case-open {
     .financial-case-actions .btn {
         width: 100%;
     }
+}
+
+
+/* --- 12. Portada provisional para un nuevo proyecto --- */
+.project-placeholder-image {
+    width: 100%;
+    height: 220px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: #edf1f5;
+    color: #9aa8b9;
+    font-size: 3rem;
 }

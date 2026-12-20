@@ -52,37 +52,41 @@ function embedPowerBIDashboard() {
 document.addEventListener('DOMContentLoaded', embedPowerBIDashboard);
 
 
-// Business Case modal: solo Análisis Financiero & Business Intelligence
+// Business Case: lógica reutilizable para todas las tarjetas con ventana modal.
 document.addEventListener('DOMContentLoaded', function() {
-    const dialog = document.getElementById('financial-project-dialog');
-    const openButton = document.getElementById('financial-project-open');
-    const closeButton = document.getElementById('financial-project-close');
+    const openButtons = document.querySelectorAll('.project-buttons button[aria-controls]');
 
-    if (!dialog || !openButton || !closeButton) return;
+    openButtons.forEach(function(openButton) {
+        const dialog = document.getElementById(openButton.getAttribute('aria-controls'));
+        if (!dialog || !dialog.classList.contains('financial-case-modal')) return;
 
-    openButton.addEventListener('click', function() {
-        if (dialog.open) return;
-        dialog.showModal();
-        document.body.classList.add('financial-case-open');
-    });
+        const closeButton = dialog.querySelector('.financial-case-close');
+        if (!closeButton) return;
 
-    closeButton.addEventListener('click', function() {
-        dialog.close();
-    });
+        openButton.addEventListener('click', function() {
+            if (dialog.open) return;
+            dialog.showModal();
+            document.body.classList.add('financial-case-open');
+        });
 
-    // Cerrar cuando se hace clic fuera de la ventana.
-    dialog.addEventListener('click', function(event) {
-        if (event.target !== dialog) return;
+        closeButton.addEventListener('click', function() {
+            dialog.close();
+        });
 
-        const bounds = dialog.getBoundingClientRect();
-        const outside = event.clientX < bounds.left || event.clientX > bounds.right ||
-                        event.clientY < bounds.top || event.clientY > bounds.bottom;
-        if (outside) dialog.close();
-    });
+        // Cerrar cuando se hace clic fuera de la ventana.
+        dialog.addEventListener('click', function(event) {
+            if (event.target !== dialog) return;
 
-    // También se ejecuta al cerrar con la tecla Escape.
-    dialog.addEventListener('close', function() {
-        document.body.classList.remove('financial-case-open');
-        openButton.focus({ preventScroll: true });
+            const bounds = dialog.getBoundingClientRect();
+            const outside = event.clientX < bounds.left || event.clientX > bounds.right ||
+                            event.clientY < bounds.top || event.clientY > bounds.bottom;
+            if (outside) dialog.close();
+        });
+
+        // También se ejecuta al cerrar con la tecla Escape.
+        dialog.addEventListener('close', function() {
+            document.body.classList.remove('financial-case-open');
+            openButton.focus({ preventScroll: true });
+        });
     });
 });
